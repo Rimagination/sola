@@ -18,7 +18,9 @@ knitr::opts_chunk$set(
 <!-- badges: start -->
 <!-- badges: end -->
 
-The goal of `sola` is to provide tools for solar resource assessment and utilization. This package implements the function of calculating solar radiation based on sunshine hours, latitude, and other related parameters. Compared with other existing packages, the main advantage of `sola` is the use of vectorization operations, allowing for efficient calculation of large datasets. The package is continuously updated to include more functions relevant to solar energy resource assessment.
+**根据日照时数估算太阳辐射。** R 包 `sola` 的 `calc_Rs()` 接受纬度、日期和日照时数。先用下方的单日示例核对输入，再传入逐日记录或多个站点的数据。批量计算时，确保三组输入按站点和日期一一对应。
+
+**Estimate solar radiation from sunshine duration in R.** Use `calc_Rs()` for a single day or pass vectors of latitudes, dates and sunshine hours. Keep each observation aligned across the three inputs. The examples below cover a single site, multiple records and gridded data.
 
 ## Installation
 
@@ -26,7 +28,7 @@ You can install the development version of sola from [GitHub](https://github.com
 
 ``` r
 # install.packages("devtools")
-devtools::install_github("renliang1996/sola")
+devtools::install_github("Rimagination/sola")
 ```
 
 ## Example
