@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="man/figures/sola-mark.svg" alt="sola" width="116">
+</p>
+
 # sola
 
 **简体中文** · [English](./README.md)

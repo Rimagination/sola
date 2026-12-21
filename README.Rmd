@@ -13,6 +13,10 @@ knitr::opts_chunk$set(
 )
 ```
 
+<p align="center">
+  <img src="man/figures/sola-mark.svg" alt="sola" width="116">
+</p>
+
 # sola
 
 <!-- badges: start -->

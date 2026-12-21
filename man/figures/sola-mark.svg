@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-labelledby="title desc">
+  <title id="title">sola</title>
+  <desc id="desc">The path of the sun above a horizon, with rays marking sunshine hours.</desc>
+  <defs>
+    <linearGradient id="field" x1="0" y1="0" x2=".7" y2="1">
+      <stop stop-color="#351E4E"/>
+      <stop offset="1" stop-color="#AA4151"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="4" y="4" width="184" height="184" rx="44"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="url(#field)" d="M0 0H192V192H0z"/>
+    <circle cx="96" cy="102" r="65" fill="#ED7B47" opacity=".22"/>
+    <path d="M20 111a76 76 0 0 1 152 0" fill="none" stroke="#FEC881" stroke-width="3" stroke-dasharray="2 9"/>
+    <circle cx="96" cy="36" r="6" fill="#FFF1B2"/>
+    <g fill="none" stroke="#FFCA60" stroke-width="6">
+      <path d="M96 52v11m-29-3 5 10m-27 11 10 6m-19 18h12m77-45-5 10m27 11-10 6m19 18h-12"/>
+    </g>
+    <circle cx="96" cy="108" r="36" fill="#FFBE36"/>
+    <circle cx="96" cy="108" r="27" fill="#FFE395"/>
+    <path d="M-3 113 27 103q20-6 45 5t45 5l45-16 35 5v99H-3Z" fill="#ED754D"/>
+    <path d="M-3 130q45-19 98-3t101-9v86H-3Z" fill="#B13B56"/>
+    <path d="M-8 151q51-1 99-12t110 8v59H-8Z" fill="#54264E"/>
+    <path d="M41 114h110M67 122h56m-41 8h28" stroke="#FFF4C4" stroke-width="4.5"/>
+  </g>
+</svg>
