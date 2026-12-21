@@ -4,6 +4,8 @@
   <img src="man/figures/sola-mark.svg" alt="sola" width="116">
 </p>
 
+<div align="center">
+
 # sola
 
 <!-- badges: start -->
@@ -14,6 +16,8 @@
 **Estimate daily solar radiation from sunshine duration, latitude and date in R.** `calc_Rs()` returns a numeric vector in MJ/m²/day. Use `radNC()` for a raster time series.
 
 [First calculation](#example) · [NetCDF example](#advanced-usage) · [Function reference](man/calc_Rs.Rd)
+
+</div>
 
 ## Installation
 

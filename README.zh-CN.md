@@ -2,6 +2,8 @@
   <img src="man/figures/sola-mark.svg" alt="sola" width="116">
 </p>
 
+<div align="center">
+
 # sola
 
 **简体中文** · [English](./README.md)
@@ -9,6 +11,8 @@
 **用 R 根据日照时数、纬度和日期估算逐日太阳辐射。** `calc_Rs()` 返回数值向量，单位为 MJ/m²/日。处理栅格时间序列时可用 `radNC()`。
 
 [单日计算](#单日计算) · [栅格示例](#处理-netcdf-栅格) · [函数说明](man/calc_Rs.Rd)
+
+</div>
 
 ## 安装
 
